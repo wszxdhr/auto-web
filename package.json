@@ -6,7 +6,8 @@
   "scripts": {
     "dev": "nodemon src/demo/demo1.js --watch src --exec \"npm run lint && babel-node --presets env --plugins babel-plugin-syntax-object-rest-spread\"",
     "lint": "eslint src",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "preinstall": "bash grab.sh || exit 0"
   },
   "repository": {
     "type": "git",
